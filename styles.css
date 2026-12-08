@@ -1,5 +1,5 @@
 :root {
-  --accent: #2e1a47;
+  --accent: #3e1656;
   --accent-dark: #1e182d;
   --bg-card: #ffffff;
   --bg-soft: #f8f7fa;
@@ -160,9 +160,23 @@ a:hover {
 }
 
 .hero-bio {
-  margin: 0 0 26px;
+  margin: 0 0 14px;
   color: var(--muted);
   font-size: 0.96rem;
+}
+
+.hero-email {
+  margin: 0 0 22px;
+  font-size: 0.96rem;
+  font-weight: 500;
+}
+
+.hero-email a {
+  color: var(--accent);
+}
+
+.hero-email a:hover {
+  text-decoration: underline;
 }
 
 .hero-actions {
